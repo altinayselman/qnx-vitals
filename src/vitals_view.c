@@ -3,7 +3,9 @@
  * files (/dev/vitals/status, /dev/vitals/strip) and runs at low priority: the
  * display may lag under load, the alarm path never waits for it.
  *
- * Usage: vitals_view [-r refresh_ms] [-n count] [-w columns]
+ * Usage: vitals_view [-r refresh_ms] [-n count] [-w columns] [-a annunciator_log]
+ *   -a  also show the last lines the supervisor printed (its stdout redirected
+ *       to a file, e.g. in /dev/shmem)
  *
  * Copyright 2026 Selman Altinay
  * SPDX-License-Identifier: Apache-2.0
@@ -48,7 +50,9 @@ static const char *field(const char *s, const char *key)
 int main(int argc, char **argv)
 {
     int refresh = 200, count = -1, cols = 90, opt;
-    while ((opt = getopt(argc, argv, "r:n:w:")) != -1) {
+    const char *annlog = NULL;
+    while ((opt = getopt(argc, argv, "r:n:w:a:")) != -1) {
+        if (opt == 'a') annlog = optarg;
         if (opt == 'r') refresh = atoi(optarg);
         else if (opt == 'n') count = atoi(optarg);
         else if (opt == 'w') cols = atoi(optarg);
@@ -124,6 +128,27 @@ int main(int argc, char **argv)
             printf("\n   \033[1;37;41m ALARM: %s \033[0m\033[K\n", alarms);
         else
             printf("\n   \033[1;30;42m no active alarm \033[0m\033[K\n");
+        if (annlog) {
+            static char al[16384];
+            int len = slurp(annlog, al, sizeof(al));
+            printf("\n   \033[1msupervisor (priority 60): last annunciations\033[0m\033[K\n");
+            if (len > 0) {
+                const char *lines[4] = { 0 };
+                int nl = 0;
+                for (char *q = al; *q; ) {
+                    char *e = strchr(q, '\n');
+                    if (e) *e = 0;
+                    if (strstr(q, "ALARM") || strstr(q, "cleared")) { lines[nl % 4] = q; nl++; }
+                    if (!e) break;
+                    q = e + 1;
+                }
+                int k = nl < 4 ? 0 : nl % 4;
+                for (int i = 0; i < 4; i++) {
+                    const char *l = lines[(k + i) % 4];
+                    printf("   %s\033[0m\033[K\n", l ? l : "");
+                }
+            }
+        }
         printf("\033[J");
         fflush(stdout);
         usleep((useconds_t)refresh * 1000);

@@ -1,0 +1,30 @@
+qnx-vitals
+Copyright 2026 Selman Altinay
+
+This product is licensed under the Apache License, Version 2.0 (LICENSE).
+
+ECG data
+--------
+The recordings replayed by this project are NOT included in this repository.
+tools/fetch-data.sh downloads them from PhysioNet:
+
+  MIT-BIH Arrhythmia Database, version 1.0.0
+  https://physionet.org/content/mitdb/1.0.0/
+  Licence: Open Data Commons Attribution License v1.0
+  https://physionet.org/content/mitdb/view-license/1.0.0/
+
+  Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database.
+  IEEE Eng in Med and Biol 20(3):45-50 (May-June 2001). (PMID: 11446209)
+
+  Goldberger A, Amaral L, Glass L, Hausdorff J, Ivanov PC, Mark R, Mietus JE,
+  Moody GB, Peng CK, Stanley HE. PhysioBank, PhysioToolkit, and PhysioNet:
+  Components of a new research resource for complex physiologic signals.
+  Circulation 101(23):e215-e220 (2000).
+
+The derived logs and figures in results/ contain beat positions and short
+plotted excerpts computed from records 100, 203, 209 and 232 of that
+database, used under the same licence with this attribution.
+
+The QRS detector follows the method of Pan J, Tompkins WJ. A real-time QRS
+detection algorithm. IEEE Trans Biomed Eng 32(3):230-236 (1985). The code is
+an independent implementation.

@@ -18,8 +18,8 @@ sleep 0.3
 mon=$!
 sleep 0.5
 hog=""
-if [ -n "$HOG" ]; then ./cpu_hog $HOG 2>> "$out.monitor.txt" & hog=$!; sleep 0.5; fi
-echo "run $tag: record $rec, monitor [$MON], load [$HOG], replay [$*]"
+if [ -n "$HOG" ]; then ./cpu_hog $HOG 2> "$out.hog.txt" & hog=$!; sleep 0.5; fi
+echo "run $tag: record $rec, monitor [$MON], load [$HOG], replay [$*]" | tee "$out.meta.txt"
 ./ecg_replay "$@" "rec/$rec.ecg" 2> "$out.replay.txt"
 wait $mon
 [ -n "$hog" ] && kill $hog
