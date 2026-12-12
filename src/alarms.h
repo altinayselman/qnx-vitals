@@ -3,7 +3,7 @@
  * same decisions on every run. Mirrored by tools/alarmref.py.
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #ifndef VITALS_ALARMS_H
 #define VITALS_ALARMS_H

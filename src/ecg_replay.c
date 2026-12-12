@@ -10,7 +10,7 @@
  * Usage: ecg_replay [-p prio] [-T period_us] [-s start_s] [-d duration_s] record.ecg
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #include <errno.h>
 #include <fcntl.h>

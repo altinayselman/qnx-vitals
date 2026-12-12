@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build the QNX 8.0 x86_64 QEMU image used for the results in this repository.
 # Copyright 2026 Selman Altinay
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 # Usage: scripts/vm/make-image.sh <vm-dir> <ssh-public-key>
 # Needs the SDP environment (mkqnximage on PATH). On Windows run it from a

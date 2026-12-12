@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Cross-compile qnx-vitals for QNX 8.0 with the SDP's qcc (GCC 12).
 # Copyright 2026 Selman Altinay
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 # Prerequisite: the QNX SDP 8.0 environment (QNX_HOST, QNX_TARGET, qcc on
 # PATH): `source ~/qnx800/qnxsdp-env.sh` on Linux, qnxsdp-env.bat on Windows.

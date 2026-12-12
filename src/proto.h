@@ -2,7 +2,7 @@
  * Messages and pulses shared by the qnx-vitals processes.
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #ifndef VITALS_PROTO_H
 #define VITALS_PROTO_H

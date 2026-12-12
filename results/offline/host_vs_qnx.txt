@@ -1,0 +1,8 @@
+100.beats: QNX target == Linux host (byte-identical)
+100.alarms: QNX target == Linux host (byte-identical)
+203.beats: QNX target == Linux host (byte-identical)
+203.alarms: QNX target == Linux host (byte-identical)
+209.beats: QNX target == Linux host (byte-identical)
+209.alarms: QNX target == Linux host (byte-identical)
+232.beats: QNX target == Linux host (byte-identical)
+232.alarms: QNX target == Linux host (byte-identical)

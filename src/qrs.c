@@ -7,7 +7,7 @@
  * 200 ms refractory period and a bounded search-back for missed beats.
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #include "qrs.h"
 

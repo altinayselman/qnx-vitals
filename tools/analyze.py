@@ -2,7 +2,7 @@
 """Summarise qnx-vitals runs pulled from the QNX target.
 
 Copyright 2026 Selman Altinay
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: MIT
 
 Usage: analyze.py <run-dir> <rec-dir> <offline-dir> <out.json> <tag> [<tag> ...]
 

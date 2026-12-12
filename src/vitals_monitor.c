@@ -23,7 +23,7 @@
  * Usage: vitals_monitor [-F] [-w base_prio] [-t tick_prio] [-D deadline_us] [-o out_prefix]
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #include <errno.h>
 #include <inttypes.h>

@@ -8,7 +8,7 @@
  *   writes <out-prefix>.beats.csv and <out-prefix>.alarms.csv
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #include <inttypes.h>
 #include <stdio.h>

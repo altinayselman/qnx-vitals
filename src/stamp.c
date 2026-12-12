@@ -3,7 +3,7 @@
  * uses), so test scripts can time-stamp fault injections on the same clock.
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #include <inttypes.h>
 #include <stdio.h>

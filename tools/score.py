@@ -2,7 +2,7 @@
 """Score detected beats and alarms against the MIT-BIH reference annotations.
 
 Copyright 2026 Selman Altinay
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: MIT
 
 Beats: ANSI/AAMI EC57 style matching, 150 ms window, scoring from 5 min on
 (the standard excludes the first 5 minutes as the learning period).

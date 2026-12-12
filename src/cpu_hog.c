@@ -5,7 +5,7 @@
  * Usage: cpu_hog [-n threads] [-p prio] [-s seconds]
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #include <pthread.h>
 #include <sched.h>

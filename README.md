@@ -192,5 +192,5 @@ byte-identical on both (it is, for all four records).
 
 ## Licence
 
-Apache License 2.0 (`LICENSE`). The ECG data is not included and keeps its own licence (ODC-By 1.0,
+MIT License (`LICENSE`). The ECG data is not included and keeps its own licence (ODC-By 1.0,
 see `NOTICE`).

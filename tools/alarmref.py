@@ -5,7 +5,7 @@ alarms; run on the monitor's detected beats it must reproduce what the
 monitor raised (a cross-check of the C implementation).
 
 Copyright 2026 Selman Altinay
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: MIT
 """
 import csv
 

@@ -2,7 +2,7 @@
  * The .ecg replay file written by tools/wfdb2bin.py.
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #ifndef VITALS_ECGFILE_H
 #define VITALS_ECGFILE_H

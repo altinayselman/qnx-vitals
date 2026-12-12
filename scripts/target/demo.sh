@@ -2,7 +2,7 @@
 # The three scenes of the demo video, on the QNX target. Each scene is a real
 # run; nothing on screen is simulated.
 # Copyright 2026 Selman Altinay
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # Usage: demo.sh pause|load-fixed|load-inherit|fault
 cd "${VITALS_DIR:-/data/vitals}" || exit 1
 ann=/dev/shmem/vitals_annunciator.txt

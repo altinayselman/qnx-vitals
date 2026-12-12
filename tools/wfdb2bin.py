@@ -3,7 +3,7 @@
 the QNX monitor replays and the host scorer reads.
 
 Copyright 2026 Selman Altinay
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: MIT
 
 Outputs, next to the chosen output prefix:
   <rec>.ecg        binary: 32-byte header + little-endian int16 samples of the

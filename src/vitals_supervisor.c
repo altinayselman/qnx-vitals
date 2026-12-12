@@ -12,7 +12,7 @@
  * Usage: vitals_supervisor [-p prio] [-W watchdog_ms] [-o out_prefix] [-q]
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #include <inttypes.h>
 #include <pthread.h>

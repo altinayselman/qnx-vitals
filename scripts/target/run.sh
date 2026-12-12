@@ -2,7 +2,7 @@
 # One real-time run on the QNX target: supervisor + monitor + replay, with an
 # optional CPU load. Logs go to run/<tag>.*
 # Copyright 2026 Selman Altinay
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 # Usage: run.sh <record> <tag> [ecg_replay options]
 #   MON="-F -w 10"   extra vitals_monitor options (here: fixed-priority channel)

@@ -3,7 +3,7 @@
 # verify them against PhysioNet's published SHA-256 sums, and convert them.
 # Data licence: Open Data Commons Attribution License v1.0 (see NOTICE).
 # Copyright 2026 Selman Altinay
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 set -euo pipefail
 here="$(cd "$(dirname "$0")/.." && pwd)"
 raw="$here/data/raw"; rec="$here/data/rec"

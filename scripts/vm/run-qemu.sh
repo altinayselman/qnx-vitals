@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Boot the image under KVM (Linux or WSL2) with SSH forwarded to localhost:2222.
 # Copyright 2026 Selman Altinay
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # Usage: scripts/vm/run-qemu.sh <vm-dir>
 set -euo pipefail
 out="${1:?vm directory}/output"

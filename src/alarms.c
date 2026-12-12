@@ -2,7 +2,7 @@
  * Alarm rules (see alarms.h). Constant work per call, no allocation.
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #include "alarms.h"
 

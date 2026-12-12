@@ -1,0 +1,34 @@
+# qcc build check 2026-12-11T23:54:03Z
+cc: targets available in $QNX_HOST/etc/qcc:
+	12.2.0,gcc_ntoaarch64le
+	12.2.0,gcc_ntoaarch64le_cxx
+total 124
+-rw-r--r-- 1 Admin 197121 13896 Dec 12 00:54 cpu_hog
+-rw-r--r-- 1 Admin 197121 14440 Dec 12 00:54 ecg_replay
+-rw-r--r-- 1 Admin 197121  9328 Dec 12 00:55 stamp
+-rw-r--r-- 1 Admin 197121 24368 Dec 12 00:54 vitals_monitor
+-rw-r--r-- 1 Admin 197121 18256 Dec 12 00:54 vitals_offline
+-rw-r--r-- 1 Admin 197121 18824 Dec 12 00:54 vitals_supervisor
+-rw-r--r-- 1 Admin 197121 14128 Dec 12 00:54 vitals_view
+total 124
+-rw-r--r-- 1 Admin 197121 14184 Dec 12 00:56 cpu_hog
+-rw-r--r-- 1 Admin 197121 14664 Dec 12 00:55 ecg_replay
+-rw-r--r-- 1 Admin 197121  9568 Dec 12 00:56 stamp
+-rw-r--r-- 1 Admin 197121 24976 Dec 12 00:55 vitals_monitor
+-rw-r--r-- 1 Admin 197121 14640 Dec 12 00:55 vitals_offline
+-rw-r--r-- 1 Admin 197121 19280 Dec 12 00:55 vitals_supervisor
+-rw-r--r-- 1 Admin 197121 14464 Dec 12 00:55 vitals_view
+build/aarch64le/cpu_hog:           ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=874f64a450781f025b862f3c2039e083, with debug_info, not stripped
+build/aarch64le/ecg_replay:        ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=6d2929b913174a34746f54c335c3c268, with debug_info, not stripped
+build/aarch64le/stamp:             ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=445b4b18b442e35f94bea13cb9bf88b8, with debug_info, not stripped
+build/aarch64le/vitals_monitor:    ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=544193078c03b004dcbf7817fc4cf113, with debug_info, not stripped
+build/aarch64le/vitals_offline:    ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=3c41bfe59b0c6340764363234218d433, with debug_info, not stripped
+build/aarch64le/vitals_supervisor: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=c0828b606262257a751f57f85dd839e3, with debug_info, not stripped
+build/aarch64le/vitals_view:       ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=b2747baa4a984924fb89a61c6bced347, with debug_info, not stripped
+build/x86_64/cpu_hog:              ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=1967c944e978d211406e2d0fd86ab5d9, with debug_info, not stripped
+build/x86_64/ecg_replay:           ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=9be08212516cb6ffc03991b2fcd37d96, with debug_info, not stripped
+build/x86_64/stamp:                ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=d45d2ab115d660222e74cd4936d4024e, with debug_info, not stripped
+build/x86_64/vitals_monitor:       ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=7d3ca6b40b7141e63a7b4b45d85d7926, with debug_info, not stripped
+build/x86_64/vitals_offline:       ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=5bfdfe6f3cf3233512ab23ab7c3b0ab8, with debug_info, not stripped
+build/x86_64/vitals_supervisor:    ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=91f956b521210e1874b9576a143a2a7f, with debug_info, not stripped
+build/x86_64/vitals_view:          ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=d97e5b4c68c7933fb461cbf57b061851, with debug_info, not stripped

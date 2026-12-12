@@ -5,7 +5,7 @@
 # Each injection is time-stamped on CLOCK_MONOTONIC (./stamp), the clock all
 # logs use, so the detection latency is measured, not estimated.
 # Copyright 2026 Selman Altinay
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 cd "${VITALS_DIR:-/data/vitals}" || exit 1
 out=run/fault_232
 ./vitals_supervisor -o $out > $out.supervisor.txt 2>&1 &

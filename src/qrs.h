@@ -3,7 +3,7 @@
  * Portable C99: the same file builds for QNX 8.0 and for a Linux host test.
  *
  * Copyright 2026 Selman Altinay
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: MIT
  */
 #ifndef VITALS_QRS_H
 #define VITALS_QRS_H

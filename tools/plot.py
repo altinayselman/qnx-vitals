@@ -2,7 +2,7 @@
 """Figures for the README and the video, drawn from real run logs.
 
 Copyright 2026 Selman Altinay
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: MIT
 
 Usage:
   plot.py ecg <rec-prefix> <run-prefix> <t0_s> <t1_s> <out.png>
@@ -69,8 +69,10 @@ def ecg(rec, run, t0, t1, out):
     ax.set_ylabel("ECG (mV)")
     ax.set_xlim(t0, t1)
     ax.legend(loc="upper left", bbox_to_anchor=(0, -0.2), frameon=False, fontsize=8, ncol=2)
-    ax.set_title(f"Record {rec.replace(chr(92), '/').rsplit('/', 1)[-1]}: a 4.2 s pause, replayed in real time",
-                 loc="left", fontsize=11)
+    name = rec.replace(chr(92), "/").rsplit("/", 1)[-1]
+    gaps = [(e - s) / fs + alarmref.PAUSE_S for k, s, e, _ in spans if k == "PAUSE"]
+    what = f"a {max(gaps):.1f} s pause" if gaps else "alarms"
+    ax.set_title(f"Record {name}: {what}, replayed in real time on QNX", loc="left", fontsize=11)
     fig.tight_layout()
     fig.savefig(out)
 
