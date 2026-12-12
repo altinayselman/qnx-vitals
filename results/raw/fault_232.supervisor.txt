@@ -1,0 +1,30 @@
+vitals_supervisor: priority 60, watchdog 300 ms, waiting for the monitor
+[1;31m[   11.206 s] ALARM   BRADY         (monitor)[0m
+[32m[   17.281 s] cleared BRADY         (monitor)[0m
+[1;31m[   19.021 s] ALARM   BRADY         (monitor)[0m
+[32m[   19.686 s] cleared BRADY         (monitor)[0m
+[1;31m[   28.489 s] ALARM   BRADY         (monitor)[0m
+[32m[   32.855 s] cleared BRADY         (monitor)[0m
+[1;33m[   40.928 s] ALARM   SIGNAL_LOSS   (monitor)[0m
+[32m[   42.827 s] cleared SIGNAL_LOSS   (monitor)[0m
+[1;31m[   43.567 s] ALARM   BRADY         (monitor)[0m
+[32m[   48.010 s] cleared BRADY         (monitor)[0m
+[1;31m[   53.495 s] ALARM   BRADY         (monitor)[0m
+[32m[   55.600 s] cleared BRADY         (monitor)[0m
+[1;31m[   59.705 s] ALARM   BRADY         (monitor)[0m
+[32m[   64.145 s] cleared BRADY         (monitor)[0m
+[1;31m[   67.365 s] ALARM   BRADY         (monitor)[0m
+[32m[   68.035 s] cleared BRADY         (monitor)[0m
+[1;31m[   73.515 s] ALARM   BRADY         (monitor)[0m
+[1;33m[   76.151 s] ALARM   MONITOR_FAULT (no heartbeat)[0m
+[32m[   77.849 s] cleared MONITOR_FAULT (heartbeat back)[0m
+[32m[   77.849 s] cleared BRADY         (monitor)[0m
+[1;31m[   99.660 s] ALARM   BRADY         (monitor)[0m
+[32m[  100.320 s] cleared BRADY         (monitor)[0m
+[1;31m[  107.107 s] ALARM   BRADY         (monitor)[0m
+[32m[  107.782 s] cleared BRADY         (monitor)[0m
+[1;31m[  114.552 s] ALARM   BRADY         (monitor)[0m
+[32m[  115.252 s] cleared BRADY         (monitor)[0m
+[1;31m[  117.872 s] ALARM   BRADY         (monitor)[0m
+[32m[  118.552 s] cleared BRADY         (monitor)[0m
+vitals_supervisor: 28 annunciations logged

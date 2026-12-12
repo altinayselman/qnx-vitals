@@ -1,0 +1,28 @@
+vitals_supervisor: priority 60, watchdog 300 ms, waiting for the monitor
+[1;31m[  306.646 s] ALARM   TACHY         (monitor)[0m
+[32m[  308.412 s] cleared TACHY         (monitor)[0m
+[1;31m[  348.487 s] ALARM   TACHY         (monitor)[0m
+[32m[  349.690 s] cleared TACHY         (monitor)[0m
+[1;31m[  396.510 s] ALARM   TACHY         (monitor)[0m
+[32m[  397.165 s] cleared TACHY         (monitor)[0m
+[1;31m[  423.347 s] ALARM   TACHY         (monitor)[0m
+[32m[  431.177 s] cleared TACHY         (monitor)[0m
+[1;31m[  557.560 s] ALARM   TACHY         (monitor)[0m
+[32m[  586.065 s] cleared TACHY         (monitor)[0m
+[1;31m[  600.933 s] ALARM   TACHY         (monitor)[0m
+[32m[  624.707 s] cleared TACHY         (monitor)[0m
+[1;31m[  736.228 s] ALARM   TACHY         (monitor)[0m
+[32m[  752.104 s] cleared TACHY         (monitor)[0m
+[1;31m[  794.215 s] ALARM   TACHY         (monitor)[0m
+[32m[  804.790 s] cleared TACHY         (monitor)[0m
+[1;31m[  864.648 s] ALARM   TACHY         (monitor)[0m
+[32m[  871.096 s] cleared TACHY         (monitor)[0m
+[1;31m[ 1531.872 s] ALARM   TACHY         (monitor)[0m
+[32m[ 1534.947 s] cleared TACHY         (monitor)[0m
+[1;31m[ 1617.191 s] ALARM   TACHY         (monitor)[0m
+[32m[ 1619.017 s] cleared TACHY         (monitor)[0m
+[1;31m[ 1716.712 s] ALARM   TACHY         (monitor)[0m
+[32m[ 1725.177 s] cleared TACHY         (monitor)[0m
+[1;31m[ 1757.399 s] ALARM   TACHY         (monitor)[0m
+[32m[ 1760.051 s] cleared TACHY         (monitor)[0m
+vitals_supervisor: 26 annunciations logged

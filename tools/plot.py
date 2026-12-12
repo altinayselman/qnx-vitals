@@ -84,7 +84,7 @@ def resp(out, specs):
         with open(path, encoding="ascii") as f:
             v = sorted(int(r["resp_us"]) for r in csv.DictReader(f))
         n = len(v)
-        miss = sum(1 for x in v if x > 5000)
+        miss = sum(1 for x in v if x >= 5000)
         ys = [1 - (i + 1) / n for i in range(n)]
         ax.step([max(x, 1) for x in v], [max(y, 0.5 / n) for y in ys], color=col, lw=2,
                 label=f"{label}: max {v[-1] / 1000:.1f} ms, {miss} of {n} late")
@@ -95,7 +95,7 @@ def resp(out, specs):
     ax.set_xlabel("response time: frame due -> processed (us, log)")
     ax.set_ylabel("share of frames slower")
     ax.legend(loc="lower left", frameon=False, fontsize=8)
-    ax.set_title("Same code, same load: only the channel's priority rule differs", loc="left", fontsize=11)
+    ax.set_title("Record 203, 10 min each: under load only the channel priority rule differs", loc="left", fontsize=11)
     fig.tight_layout()
     fig.savefig(out)
 

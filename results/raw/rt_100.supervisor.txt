@@ -1,0 +1,4 @@
+vitals_supervisor: priority 60, watchdog 300 ms, waiting for the monitor
+[1;33m[  458.081 s] ALARM   SIGNAL_LOSS   (monitor)[0m
+[32m[  458.101 s] cleared SIGNAL_LOSS   (monitor)[0m
+vitals_supervisor: 2 annunciations logged

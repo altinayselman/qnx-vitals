@@ -1,0 +1,1 @@
+vitals_monitor: ready, pid 8245268 chid 1, priority-inheritance channel, base priority 10, deadline 5000 us

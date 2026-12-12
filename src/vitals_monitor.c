@@ -231,11 +231,17 @@ static void tech_alarm(int id, int on, int64_t sample)
 static void process_frame(const frame_msg_t *f, uint64_t t_in)
 {
     alarm_event_t ev[8];
+    /* the detector counts samples from the first one it sees; a replay that starts
+       mid-record (ecg_replay -s) needs that count moved to record sample numbers */
+    static int64_t base = -1;
+    if (base < 0)
+        base = f->first;
     snap_begin();
     for (int i = 0; i < f->nsamp; i++) {
         int64_t idx = f->first + i, b;
         int n = 0;
         if (qrs_step(&q, f->s[i], &b)) {
+            b += base;
             if (nbeats < MAX_BEATS)
                 blog[nbeats++] = (beat_log_t){ b, idx };
             snap.beatmark[b % STRIP_N] = 1;

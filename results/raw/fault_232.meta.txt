@@ -1,0 +1,1 @@
+run fault_232: record 232, monitor [], load [], replay [-d 120], faults: replay STOP 40-42 s, monitor STOP 75-77 s

@@ -1,0 +1,2 @@
+ecg_replay: record 203 lead MLII, 1805.6 s from 0.0 s, 360 Hz, frame every 5000.000 us (clock tick 1000.000 us), prio 40
+ecg_replay: 360584 frames, 360636 timer pulses, pulse interval min 22.9 us max 49579.5 us, 304 intervals > 1.5 periods

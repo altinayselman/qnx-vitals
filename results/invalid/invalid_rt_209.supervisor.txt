@@ -1,0 +1,24 @@
+vitals_supervisor: priority 60, watchdog 300 ms, waiting for the monitor
+[1;31m[  306.635 s] ALARM   TACHY         (monitor)[0m
+[32m[  308.400 s] cleared TACHY         (monitor)[0m
+[1;31m[  348.481 s] ALARM   TACHY         (monitor)[0m
+[32m[  349.676 s] cleared TACHY         (monitor)[0m
+[1;31m[  396.499 s] ALARM   TACHY         (monitor)[0m
+[32m[  397.154 s] cleared TACHY         (monitor)[0m
+[1;31m[  423.332 s] ALARM   TACHY         (monitor)[0m
+[32m[  431.164 s] cleared TACHY         (monitor)[0m
+[1;31m[  557.549 s] ALARM   TACHY         (monitor)[0m
+[32m[  586.056 s] cleared TACHY         (monitor)[0m
+[1;31m[  600.920 s] ALARM   TACHY         (monitor)[0m
+[32m[  624.696 s] cleared TACHY         (monitor)[0m
+[1;31m[  736.217 s] ALARM   TACHY         (monitor)[0m
+[32m[  752.094 s] cleared TACHY         (monitor)[0m
+[1;31m[  794.204 s] ALARM   TACHY         (monitor)[0m
+[32m[  804.781 s] cleared TACHY         (monitor)[0m
+[1;33m[ 1429.901 s] ALARM   MONITOR_FAULT (no heartbeat)[0m
+[1;33m[ 1429.901 s] ALARM   SIGNAL_LOSS   (monitor)[0m
+[32m[ 1429.901 s] cleared SIGNAL_LOSS   (monitor)[0m
+[1;31m[ 1429.903 s] ALARM   TACHY         (monitor)[0m
+[32m[ 1429.904 s] cleared TACHY         (monitor)[0m
+[32m[ 1429.922 s] cleared MONITOR_FAULT (heartbeat back)[0m
+vitals_supervisor: 22 annunciations logged

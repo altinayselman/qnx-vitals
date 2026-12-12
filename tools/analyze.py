@@ -62,7 +62,7 @@ def analyse(run_dir, rec_dir, off_dir, tag):
     res["resp_us"] = {"p50": pct(resp, 50), "p99": pct(resp, 99), "p99.9": pct(resp, 99.9), "max": resp[-1] if resp else None,
                       "mean": round(sum(resp) / len(resp), 1) if resp else None}
     res["work_us"] = {"p50": pct(work, 50), "p99": pct(work, 99), "max": work[-1] if work else None}
-    res["misses"] = sum(1 for v in resp if v > DEADLINE_US)
+    res["misses"] = sum(1 for v in resp if v >= DEADLINE_US)  # resp_us is truncated to whole us; the monitor counts > 5000.000 us
     res["miss_pct"] = round(100.0 * res["misses"] / len(resp), 3) if resp else None
     txt = open(base + ".monitor.txt", encoding="ascii", errors="replace").read()
     res["mode"] = "fixed" if "FIXED" in txt else "inherit"

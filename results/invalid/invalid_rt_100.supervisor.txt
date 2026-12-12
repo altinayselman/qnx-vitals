@@ -1,0 +1,6 @@
+vitals_supervisor: priority 60, watchdog 300 ms, waiting for the monitor
+[1;33m[ 1565.780 s] ALARM   MONITOR_FAULT (no heartbeat)[0m
+[1;33m[ 1565.781 s] ALARM   SIGNAL_LOSS   (monitor)[0m
+[32m[ 1565.782 s] cleared SIGNAL_LOSS   (monitor)[0m
+[32m[ 1565.840 s] cleared MONITOR_FAULT (heartbeat back)[0m
+vitals_supervisor: 4 annunciations logged

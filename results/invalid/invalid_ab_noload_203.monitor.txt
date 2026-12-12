@@ -1,0 +1,4 @@
+vitals_monitor: ready, pid 38977554 chid 1, priority-inheritance channel, base priority 10, deadline 5000 us
+vitals_monitor: channel priority inheritance, base prio 10 | frames 56077 (replay sent 56077, missed timer ticks 49)
+  beats 979, alarm transitions 118
+  response time mean 4871.0 us, max 70038.4 us, deadline 5000 us, MISSED 7275 (12.973%)

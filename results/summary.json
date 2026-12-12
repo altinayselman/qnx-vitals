@@ -1,0 +1,464 @@
+[
+ {
+  "tag": "rt_100",
+  "record": "100",
+  "frames": 360426,
+  "resp_us": {
+   "p50": 18,
+   "p99": 110,
+   "p99.9": 214,
+   "max": 6845,
+   "mean": 21.8
+  },
+  "work_us": {
+   "p50": 1,
+   "p99": 26,
+   "max": 604
+  },
+  "misses": 1,
+  "miss_pct": 0.0,
+  "mode": "inherit",
+  "load": false,
+  "replay_frames": 360426,
+  "late_pulses": 305,
+  "identical_to_offline": {
+   "beats": true,
+   "alarms": true,
+   "beats_rt": 2270,
+   "beats_offline": 2270,
+   "prefix_match": true
+  },
+  "score": {
+   "beats_ref": 1902,
+   "tp": 1901,
+   "fp": 0,
+   "fn": 1,
+   "se": 0.9994742376445847,
+   "ppv": 1.0,
+   "alarms": {
+    "TACHY": {
+     "ref": 0,
+     "found": 0,
+     "detected": 0,
+     "false": 0,
+     "latency_median_s": null,
+     "latency_max_s": null
+    },
+    "BRADY": {
+     "ref": 0,
+     "found": 0,
+     "detected": 0,
+     "false": 0,
+     "latency_median_s": null,
+     "latency_max_s": null
+    },
+    "PAUSE": {
+     "ref": 0,
+     "found": 0,
+     "detected": 0,
+     "false": 0,
+     "latency_median_s": null,
+     "latency_max_s": null
+    }
+   }
+  },
+  "alarms_sent": 2,
+  "alarms_annunciated": 2,
+  "decide_to_annunciate_us": {
+   "p50": 14.481,
+   "max": 32.179
+  },
+  "due_to_decide_us": {
+   "p50": 0.042,
+   "max": 0.3
+  }
+ },
+ {
+  "tag": "rt_203",
+  "record": "203",
+  "frames": 360584,
+  "resp_us": {
+   "p50": 16,
+   "p99": 88,
+   "p99.9": 211,
+   "max": 9060,
+   "mean": 19.2
+  },
+  "work_us": {
+   "p50": 1,
+   "p99": 11,
+   "max": 1563
+  },
+  "misses": 2,
+  "miss_pct": 0.001,
+  "mode": "inherit",
+  "load": false,
+  "replay_frames": 360584,
+  "late_pulses": 304,
+  "identical_to_offline": {
+   "beats": true,
+   "alarms": true,
+   "beats_rt": 2966,
+   "beats_offline": 2966,
+   "prefix_match": true
+  },
+  "score": {
+   "beats_ref": 2481,
+   "tp": 2456,
+   "fp": 23,
+   "fn": 25,
+   "se": 0.9899234179766223,
+   "ppv": 0.990722065348931,
+   "alarms": {
+    "TACHY": {
+     "ref": 180,
+     "found": 169,
+     "detected": 183,
+     "false": 13,
+     "latency_median_s": 0.183,
+     "latency_max_s": 1.569
+    },
+    "BRADY": {
+     "ref": 0,
+     "found": 0,
+     "detected": 0,
+     "false": 0,
+     "latency_median_s": null,
+     "latency_max_s": null
+    },
+    "PAUSE": {
+     "ref": 0,
+     "found": 0,
+     "detected": 1,
+     "false": 1,
+     "latency_median_s": null,
+     "latency_max_s": null
+    }
+   }
+  },
+  "alarms_sent": 368,
+  "alarms_annunciated": 368,
+  "decide_to_annunciate_us": {
+   "p50": 19.166,
+   "max": 412.769
+  },
+  "due_to_decide_us": {
+   "p50": 27.515,
+   "max": 180.034
+  }
+ },
+ {
+  "tag": "rt_209",
+  "record": "209",
+  "frames": 357609,
+  "resp_us": {
+   "p50": 22,
+   "p99": 137,
+   "p99.9": 274,
+   "max": 20550,
+   "mean": 28.0
+  },
+  "work_us": {
+   "p50": 1,
+   "p99": 12,
+   "max": 20409
+  },
+  "misses": 22,
+  "miss_pct": 0.006,
+  "mode": "inherit",
+  "load": false,
+  "replay_frames": 357609,
+  "late_pulses": 1648,
+  "identical_to_offline": {
+   "beats": true,
+   "alarms": true,
+   "beats_rt": 3004,
+   "beats_offline": 3004,
+   "prefix_match": true
+  },
+  "score": {
+   "beats_ref": 2519,
+   "tp": 2519,
+   "fp": 1,
+   "fn": 0,
+   "se": 1.0,
+   "ppv": 0.9996031746031746,
+   "alarms": {
+    "TACHY": {
+     "ref": 10,
+     "found": 10,
+     "detected": 13,
+     "false": 3,
+     "latency_median_s": 0.181,
+     "latency_max_s": 0.181
+    },
+    "BRADY": {
+     "ref": 0,
+     "found": 0,
+     "detected": 0,
+     "false": 0,
+     "latency_median_s": null,
+     "latency_max_s": null
+    },
+    "PAUSE": {
+     "ref": 0,
+     "found": 0,
+     "detected": 0,
+     "false": 0,
+     "latency_median_s": null,
+     "latency_max_s": null
+    }
+   }
+  },
+  "alarms_sent": 26,
+  "alarms_annunciated": 26,
+  "decide_to_annunciate_us": {
+   "p50": 25.371,
+   "max": 121.964
+  },
+  "due_to_decide_us": {
+   "p50": 32.669,
+   "max": 79.049
+  }
+ },
+ {
+  "tag": "rt_232",
+  "record": "232",
+  "frames": 358033,
+  "resp_us": {
+   "p50": 20,
+   "p99": 110,
+   "p99.9": 216,
+   "max": 38938,
+   "mean": 23.9
+  },
+  "work_us": {
+   "p50": 1,
+   "p99": 12,
+   "max": 3938
+  },
+  "misses": 4,
+  "miss_pct": 0.001,
+  "mode": "inherit",
+  "load": false,
+  "replay_frames": 358033,
+  "late_pulses": 1392,
+  "identical_to_offline": {
+   "beats": true,
+   "alarms": true,
+   "beats_rt": 1783,
+   "beats_offline": 1783,
+   "prefix_match": true
+  },
+  "score": {
+   "beats_ref": 1485,
+   "tp": 1485,
+   "fp": 3,
+   "fn": 0,
+   "se": 1.0,
+   "ppv": 0.9979838709677419,
+   "alarms": {
+    "TACHY": {
+     "ref": 0,
+     "found": 0,
+     "detected": 1,
+     "false": 1,
+     "latency_median_s": null,
+     "latency_max_s": null
+    },
+    "BRADY": {
+     "ref": 158,
+     "found": 157,
+     "detected": 157,
+     "false": 0,
+     "latency_median_s": 0.183,
+     "latency_max_s": 0.189
+    },
+    "PAUSE": {
+     "ref": 31,
+     "found": 31,
+     "detected": 31,
+     "false": 0,
+     "latency_median_s": 0.331,
+     "latency_max_s": 0.331
+    }
+   }
+  },
+  "alarms_sent": 378,
+  "alarms_annunciated": 378,
+  "decide_to_annunciate_us": {
+   "p50": 8.869,
+   "max": 855.684
+  },
+  "due_to_decide_us": {
+   "p50": 30.23,
+   "max": 305.051
+  }
+ },
+ {
+  "tag": "ab_noload_203",
+  "record": "203",
+  "frames": 119548,
+  "resp_us": {
+   "p50": 18,
+   "p99": 95,
+   "p99.9": 209,
+   "max": 11456,
+   "mean": 21.2
+  },
+  "work_us": {
+   "p50": 1,
+   "p99": 14,
+   "max": 1580
+  },
+  "misses": 2,
+  "miss_pct": 0.002,
+  "mode": "inherit",
+  "load": false,
+  "replay_frames": 119548,
+  "late_pulses": 217,
+  "identical_to_offline": {
+   "beats": false,
+   "alarms": false,
+   "beats_rt": 979,
+   "beats_offline": 2966,
+   "prefix_match": true
+  },
+  "alarms_sent": 116,
+  "alarms_annunciated": 116,
+  "decide_to_annunciate_us": {
+   "p50": 7.662,
+   "max": 207.49
+  },
+  "due_to_decide_us": {
+   "p50": 26.98,
+   "max": 71.877
+  }
+ },
+ {
+  "tag": "ab_inherit_203",
+  "record": "203",
+  "frames": 116617,
+  "resp_us": {
+   "p50": 15,
+   "p99": 89,
+   "p99.9": 608,
+   "max": 10954,
+   "mean": 19.9
+  },
+  "work_us": {
+   "p50": 1,
+   "p99": 4,
+   "max": 4232
+  },
+  "misses": 18,
+  "miss_pct": 0.015,
+  "mode": "inherit",
+  "load": true,
+  "replay_frames": 116617,
+  "late_pulses": 2547,
+  "identical_to_offline": {
+   "beats": false,
+   "alarms": false,
+   "beats_rt": 979,
+   "beats_offline": 2966,
+   "prefix_match": true
+  },
+  "alarms_sent": 116,
+  "alarms_annunciated": 116,
+  "decide_to_annunciate_us": {
+   "p50": 8.049,
+   "max": 77.384
+  },
+  "due_to_decide_us": {
+   "p50": 17.257,
+   "max": 196.238
+  }
+ },
+ {
+  "tag": "ab_fixed_203",
+  "record": "203",
+  "frames": 109619,
+  "resp_us": {
+   "p50": 4013,
+   "p99": 10950,
+   "p99.9": 15119,
+   "max": 26558,
+   "mean": 3378.2
+  },
+  "work_us": {
+   "p50": 1,
+   "p99": 4,
+   "max": 8325
+  },
+  "misses": 38969,
+  "miss_pct": 35.549,
+  "mode": "fixed",
+  "load": true,
+  "replay_frames": 109619,
+  "late_pulses": 10986,
+  "identical_to_offline": {
+   "beats": false,
+   "alarms": false,
+   "beats_rt": 979,
+   "beats_offline": 2966,
+   "prefix_match": true
+  },
+  "alarms_sent": 116,
+  "alarms_annunciated": 116,
+  "decide_to_annunciate_us": {
+   "p50": 16.195,
+   "max": 155.069
+  },
+  "due_to_decide_us": {
+   "p50": 4005.987,
+   "max": 15048.373
+  }
+ },
+ {
+  "tag": "fault_232",
+  "record": "232",
+  "frames": 23268,
+  "resp_us": {
+   "p50": 16,
+   "p99": 108,
+   "p99.9": 255,
+   "max": 2004192,
+   "mean": 106.0
+  },
+  "work_us": {
+   "p50": 1,
+   "p99": 10,
+   "max": 194
+  },
+  "misses": 1,
+  "miss_pct": 0.004,
+  "mode": "inherit",
+  "load": false,
+  "replay_frames": 23268,
+  "late_pulses": 12,
+  "identical_to_offline": {
+   "beats": false,
+   "alarms": false,
+   "beats_rt": 115,
+   "beats_offline": 1783,
+   "prefix_match": true
+  },
+  "alarms_sent": 26,
+  "alarms_annunciated": 26,
+  "decide_to_annunciate_us": {
+   "p50": 18.816,
+   "max": 131.243
+  },
+  "due_to_decide_us": {
+   "p50": 28.528,
+   "max": 269.471
+  },
+  "fault": {
+   "signal_loss_after_ms": 112.8,
+   "monitor_fault_after_ms": 310.9,
+   "signal_loss_raised": 1,
+   "monitor_fault_raised": 1
+  }
+ }
+]

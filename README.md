@@ -19,7 +19,84 @@ a resource manager, a watchdog, and fixed real-time priorities.
   209 and 232 from PhysioNet, Open Data Commons Attribution License v1.0 (see `NOTICE`). The data is
   downloaded and checksum-verified by `tools/fetch-data.sh`; it is not stored in this repository.
 
-<!-- RESULTS -->
+## Results (measured on the QNX 8.0 target)
+
+Everything below comes from the logs in `results/raw/`, summarised by `tools/analyze.py` into
+`results/summary.json`. A frame is up to 16 ECG samples sent every 5 ms; its **response time** runs
+from the moment the frame was due (the replay's timer pulse) to the moment the monitor finished it.
+
+### Four whole records in real time (no load)
+
+| record | rhythm | beats found (Se) | beats correct (+P) | frames | late (> 5 ms) | response p50 / p99.9 / max |
+|---|---|---|---|---|---|---|
+| 100 | normal sinus rhythm | 99.95 % | 100.00 % | 360,426 | 1 | 18 us / 214 us / 6.8 ms |
+| 203 | noisy, multiform PVCs, VT runs | 98.99 % | 99.07 % | 360,584 | 2 | 16 us / 211 us / 9.1 ms |
+| 209 | SVT episodes | 100.00 % | 99.96 % | 357,609 | 22 | 22 us / 274 us / 20.6 ms |
+| 232 | sick sinus syndrome, pauses up to 6 s | 100.00 % | 99.80 % | 358,033 | 4 | 20 us / 216 us / 38.9 ms |
+
+- **29 of 1,436,652 frames (0.002 %) missed the 5 ms deadline** over two hours of ECG.
+- **The real-time decisions are identical to the offline pass**: for all four records the beats
+  (sample and decision sample) and every alarm transition equal those of `vitals_offline` over the
+  same file, and `vitals_offline` gives byte-identical output on QNX and on a Linux host
+  (`results/offline/host_vs_qnx.txt`). Timing can delay a decision; it never changed one.
+- **Alarms against the reference alarms** (the same rules applied to the cardiologists' beat
+  annotations): record 232, BRADY 157 of 158 and PAUSE 31 of 31 found, no false alarm; record 209,
+  TACHY 10 of 10 (3 extra); record 203, TACHY 169 of 180 (13 extra) and one false PAUSE in a noisy
+  stretch. Median decision delay after onset: 0.18 s (BRADY, TACHY) and 0.33 s (PAUSE, by design
+  3.0 s + 0.30 s).
+- **Every alarm reached the supervisor**: 774 of 774 alarm pulses annunciated, median 9-25 us after
+  the decision, worst 0.86 ms.
+
+![a 5.9 s pause in record 232](results/fig_232_pause.png)
+
+**About the worst frames.** The work per frame is tiny (p99 12 us). The late frames are frames
+where the processing itself took milliseconds (for example 3.9 ms for 16 samples) or where the
+frame waited milliseconds before the monitor received it, with nothing else running in the guest.
+The target is a virtual machine on a shared Windows workstation, so we attribute them to the host not
+running the virtual CPU at that moment (not measured from inside the guest). The replay logs show the same thing from the other side: its 5 ms timer
+pulses arrived more than 1.5 periods apart 304 to 1,648 times per 30-minute run.
+
+### Priority inheritance under load (record 203, 10 minutes per run)
+
+`cpu_hog -n 4 -p 10` starts four busy threads at priority 10, the monitor thread's base priority.
+
+| run | channel | late frames | response p50 / p99.9 / max |
+|---|---|---|---|
+| `ab_noload_203` | priority inheritance, no load | 2 of 119,548 | 18 us / 209 us / 11.5 ms |
+| `ab_inherit_203` | priority inheritance, 4 busy threads | 18 of 116,617 | 15 us / 608 us / 11.0 ms |
+| `ab_fixed_203` | `_NTO_CHF_FIXED_PRIORITY`, 4 busy threads | **38,969 of 109,619 (35.5 %)** | 4.0 ms / 15.1 ms / 26.6 ms |
+
+The only difference between the last two runs is the flag passed to `ChannelCreate()`. With
+inheritance, the receiving thread runs at the sender's priority 40 while it handles a frame and the
+load does not touch it. Without it, the thread competes at priority 10 with four busy threads and a
+third of the frames are late. In all three runs the beats and alarms equal the offline pass for the
+same stretch of the record: the fixed-priority monitor makes the same decisions, later. (The
+fixed-priority run has fewer frames because a late replay sends more samples per frame.)
+
+![response time distributions](results/fig_ab_203.png)
+
+### Fault injection (record 232, 120 s, `scripts/target/fault.sh`)
+
+| injected fault (time-stamped with `stamp`) | detected by | alarm | after |
+|---|---|---|---|
+| `ecg_replay` stopped for 2 s (`kill -STOP`) | monitor (20 ms timer pulse) | SIGNAL_LOSS | **112.8 ms** (limit 100 ms) |
+| `vitals_monitor` stopped for 2 s | supervisor (50 ms watchdog) | MONITOR_FAULT | **310.9 ms** (limit 300 ms) |
+
+Both alarms cleared on their own when the process resumed. The one late frame in this run is the
+frame that was due while the replay itself was stopped.
+
+### Runs that were repeated
+
+Twice the host ran short of memory and the whole virtual machine was paused. The runs that were in
+progress were discarded, kept in `results/invalid/`, and repeated from the start.
+
+### A check after the last change
+
+After the measurements, a bug that only affects replays starting mid-record (`ecg_replay -s`, used by
+the demo scenes) was fixed in `vitals_monitor` (`results/raw/recheck_232.*` is a 120 s run with the
+fixed binary from the start of record 232; its beats and alarms equal the offline pass). All the
+measured runs start at sample 0, where the fix changes nothing.
+
 
 ## Why a real-time OS for this
 
@@ -150,7 +227,7 @@ scp -i ~/qnxvm_key -P 2222 data/rec/*.ecg root@localhost:/data/vitals/rec/
 On the target (`ssh ... root@localhost`, then `cd /data/vitals`):
 
 ```sh
-./demo.sh pause          # record 232: sinus bradycardia and a 4.2 s pause
+./demo.sh pause          # record 232: a 4.2 s pause, then bradycardia
 ```
 
 ![console view](results/fig_view.png)

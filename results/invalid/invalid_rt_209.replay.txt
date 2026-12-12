@@ -1,0 +1,2 @@
+ecg_replay: record 209 lead MLII, 1805.6 s from 0.0 s, 360 Hz, frame every 5000.000 us (clock tick 1000.000 us), prio 40
+Terminated 

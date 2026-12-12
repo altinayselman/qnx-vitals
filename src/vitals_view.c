@@ -34,12 +34,14 @@ static int slurp(const char *path, char *buf, size_t cap)
 
 static const char *field(const char *s, const char *key)
 {
-    static char v[160];
+    static char ring[12][160]; /* several fields are used in one printf: one buffer each */
+    static unsigned next;
+    char *v = ring[next++ % 12];
     size_t k = strlen(key);
     for (const char *p = s; p && *p; p = strchr(p, '\n') ? strchr(p, '\n') + 1 : NULL)
         if (!strncmp(p, key, k) && p[k] == ' ') {
             size_t i = 0;
-            for (p += k + 1; *p && *p != '\n' && i + 1 < sizeof(v); p++)
+            for (p += k + 1; *p && *p != '\n' && i + 1 < sizeof(ring[0]); p++)
                 v[i++] = *p;
             v[i] = 0;
             return v;
@@ -49,7 +51,7 @@ static const char *field(const char *s, const char *key)
 
 int main(int argc, char **argv)
 {
-    int refresh = 200, count = -1, cols = 90, opt;
+    int refresh = 200, count = -1, cols = 90, opt, seen = 0;
     const char *annlog = NULL;
     while ((opt = getopt(argc, argv, "r:n:w:a:")) != -1) {
         if (opt == 'a') annlog = optarg;
@@ -66,11 +68,14 @@ int main(int argc, char **argv)
         if (count > 0)
             count--;
         if (slurp("/dev/vitals/status", st, sizeof(st)) < 0 || slurp("/dev/vitals/strip", sb, sizeof(sb)) < 0) {
+            if (seen)
+                break; /* the monitor has ended */
             printf("\033[H\033[2Kwaiting for vitals_monitor (/dev/vitals)...\n");
             fflush(stdout);
             usleep(500000);
             continue;
         }
+        seen = 1;
         /* strip: header line, then "value beatflag" per point */
         int n = 0;
         char *p = strchr(sb, '\n');

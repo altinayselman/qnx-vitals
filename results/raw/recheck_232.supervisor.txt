@@ -1,0 +1,26 @@
+vitals_supervisor: priority 60, watchdog 300 ms, waiting for the monitor
+[1;31m[   11.224 s] ALARM   BRADY         (monitor)[0m
+[32m[   17.299 s] cleared BRADY         (monitor)[0m
+[1;31m[   19.039 s] ALARM   BRADY         (monitor)[0m
+[32m[   19.704 s] cleared BRADY         (monitor)[0m
+[1;31m[   28.503 s] ALARM   BRADY         (monitor)[0m
+[32m[   32.871 s] cleared BRADY         (monitor)[0m
+[1;31m[   43.581 s] ALARM   BRADY         (monitor)[0m
+[32m[   48.026 s] cleared BRADY         (monitor)[0m
+[1;31m[   53.511 s] ALARM   BRADY         (monitor)[0m
+[32m[   55.617 s] cleared BRADY         (monitor)[0m
+[1;31m[   59.724 s] ALARM   BRADY         (monitor)[0m
+[32m[   64.160 s] cleared BRADY         (monitor)[0m
+[1;31m[   67.385 s] ALARM   BRADY         (monitor)[0m
+[32m[   68.050 s] cleared BRADY         (monitor)[0m
+[1;31m[   73.534 s] ALARM   BRADY         (monitor)[0m
+[32m[   77.583 s] cleared BRADY         (monitor)[0m
+[1;31m[   99.676 s] ALARM   BRADY         (monitor)[0m
+[32m[  100.336 s] cleared BRADY         (monitor)[0m
+[1;31m[  107.121 s] ALARM   BRADY         (monitor)[0m
+[32m[  107.801 s] cleared BRADY         (monitor)[0m
+[1;31m[  114.568 s] ALARM   BRADY         (monitor)[0m
+[32m[  115.268 s] cleared BRADY         (monitor)[0m
+[1;31m[  117.888 s] ALARM   BRADY         (monitor)[0m
+[32m[  118.572 s] cleared BRADY         (monitor)[0m
+vitals_supervisor: 24 annunciations logged
