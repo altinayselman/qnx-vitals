@@ -9,7 +9,7 @@ a resource manager, a watchdog, and fixed real-time priorities.
 > **Not a medical device.** This is a research and demonstration project. It has not been
 > validated for clinical use and must not be used to monitor patients.
 
-- **Demo video (under 3 min):** _link added after upload_
+- **Demo video (under 3 min):** https://youtu.be/94yxxU-iUa0
 - **QNX version:** QNX SDP 8.0 (QNX OS 8.0.0, kernel build 2026/06/05), free non-commercial licence.
 - **Target:** QNX 8.0 x86_64 on QEMU 8.2 with KVM (2 vCPUs, 1 GiB), image built with the SDP's
   `mkqnximage --type=qemu`. Every result below was measured on that target.
